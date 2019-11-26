@@ -2,10 +2,12 @@ Welcome to the movie-catalog wiki!
 
 In this project, I have used micro-service architecture to develop the application.
 
-This application has 3 main services:
-1. movie-catalog-service
+## This application has 3 main services:
+### 1. movie-catalog-service
 `spring.application.name=movie-catalog-service`
 `server.port=8081 `
+***
+
 
 2. movie-info-service
 `spring.application.name=movie-info-service`
